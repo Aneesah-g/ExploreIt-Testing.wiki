@@ -1,4 +1,6 @@
 # Welcome to Exploratory testing with Aneesah
+
+
 ### I'll be documenting my process through exploratory testing and showcase my finding. I'm reading the book Explore it ! by Elisabeth Hendrickson to aide in sharpening my knowledge around this QA methodology.
 
 If you have the book follow along with me.
