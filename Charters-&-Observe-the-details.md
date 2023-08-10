@@ -13,5 +13,16 @@ Simple answer is by doing it and keep generating as many charters as possible. S
 Having a a clear understanding of the requirements of the testing process is a must, understanding what's crucial to the stakeholders and going from there.
 
 ##
-Example Charter Exploration
+Example Charter Exploration - [Demo site - Opencart](https://demo.opencart.com/index.php?route=common/home&language=en-gb)
 <img width="595" alt="Screen Shot 2023-08-09 at 5 54 02 PM" src="https://github.com/Aneesah-g/ExploreIt-Testing/assets/55258890/97558e8d-a87e-4085-98af-82e65b29bc5d">
+
+##
+Observe the Details 
+
+### 
+This chapter was refreshing as it pulled from my past knowledge of being an Incident Manager & Technical Support Agent Tier 3
+
+The console log is majority important specifically the network tab, performance & console. Using the recording feature I'll go through the site exploring the console log and record my actions from the devtools.
+Uploading the Json file here to github as an example.
+
+## Example Observing the Details - [Write a review](https://demo.opencart.com/index.php?route=product/product&language=en-gb&product_id=43)
