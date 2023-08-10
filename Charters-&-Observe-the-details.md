@@ -25,4 +25,5 @@ This chapter was refreshing as it pulled from my past knowledge of being an Inci
 The console log is majority important specifically the network tab, performance & console. Using the recording feature I'll go through the site exploring the console log and record my actions from the devtools.
 Uploading the Json file here to github as an example.
 
-## Example Observing the Details - [Write a review](https://demo.opencart.com/index.php?route=product/product&language=en-gb&product_id=43)
+## 
+Example Observing the Details - [Write a review](https://demo.opencart.com/index.php?route=product/product&language=en-gb&product_id=43)
