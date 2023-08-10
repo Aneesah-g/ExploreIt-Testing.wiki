@@ -14,3 +14,4 @@ Having a a clear understanding of the requirements of the testing process is a m
 
 ##
 Example Charter Exploration
+<img width="595" alt="Screen Shot 2023-08-09 at 5 54 02 PM" src="https://github.com/Aneesah-g/ExploreIt-Testing/assets/55258890/97558e8d-a87e-4085-98af-82e65b29bc5d">
