@@ -11,7 +11,7 @@ Defining/ Understanding a products core capabilities gave some great starter que
 Quality Factors : Accuracy,Reliability,Availability,Usability,Security
 Risk is also highlighted in the chapter.
 
-****product Standards
+***Product Standards
 Being versed in standards for the product/industry you're working in is crucial. Theres already predefined standards for web based apps, communication protocols like : __IEEE,IPv4,IPv6 and DHCP__ and Operation Systems
 Knowing these standards and working within is determined by the the org you work for and how you go about testing.
 
